@@ -19,13 +19,13 @@ classDiagram
 **Test Steps:**
 1. Create a Student object named Ali.
 2. Enroll the student in Mathematics.
-3. Check the enrolled course using GetEnrolledCourse().
+3. Check the enrolled course using `GetEnrolledCourse()`.
 4. Compare the actual result with the expected result.
 
 **Expected Result:** Mathematics
 
-**Pass Criteria:** The actual course matches Mathematics.
+**Actual Result:** Mathematics
 
-**Fail Criteria:** The actual course does not match Mathematics.
+**Test Status: PASS**
 
-**Test Status:** Fill in PASS or FAIL after running the test.
+**Conclusion:** The test passed successfully. The Student class correctly enrolled the student in the Mathematics course.
