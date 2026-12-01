@@ -1,4 +1,5 @@
 ﻿
+
 using System;
 
 class Student
@@ -37,20 +38,45 @@ class Student
         Console.WriteLine("Department: " + department);
         Console.WriteLine("Course: " + enrolledCourse);
     }
+
+    
+    public string GetEnrolledCourse()
+    {
+        return enrolledCourse;
+    }
 }
 
 class Program
 {
     static void Main(string[] args)
     {
-        Student student1 = new Student(101, "Ali", 21, "Computer Engineering");
-
-        student1.DisplayInfo();
-        student1.EnrollCourse("Object Oriented Programming");
-        student1.Study();
-
+        Console.WriteLine("TEST CASE TC_001");
+        Console.WriteLine("Test: Student Course Enrollment");
         Console.WriteLine();
 
+        Student student1 = new Student(
+            101, "Ali", 21, "Computer Engineering"
+        );
+
+       
+        student1.EnrollCourse("Mathematics");
+
+  
+        string expected = "Mathematics";
+        string actual = student1.GetEnrolledCourse();
+
+   
+        if (actual == expected)
+        {
+            Console.WriteLine("Test Result: PASS");
+        }
+        else
+        {
+            Console.WriteLine("Test Result: FAIL");
+        }
+
+        Console.WriteLine();
         student1.DisplayInfo();
     }
 }
+
